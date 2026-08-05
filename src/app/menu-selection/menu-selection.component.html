@@ -1,0 +1,54 @@
+<!-- Filters -->
+<div class="filters">
+  <button class="pill">Sort by</button>
+
+  <button
+    class="pill veg"
+    [class.active]="showVeg"
+    (click)="toggleVeg()">
+    <span class="dot veg-dot"></span> Veg
+  </button>
+
+  <button
+    class="pill nonveg"
+    [class.active]="showNonVeg"
+    (click)="toggleNonVeg()">
+    <span class="dot nonveg-dot"></span> Non Veg
+  </button>
+</div>
+
+<!-- Section Header -->
+<div class="section-header" (click)="expanded = !expanded">
+  <h2>{{ section.title }} ({{ filteredItems.length }})</h2>
+  <span class="arrow">{{ expanded ? '⌃' : '⌄' }}</span>
+</div>
+
+<div class="sub-header">
+  {{ section.title }} ({{ filteredItems.length }})
+  <span class="arrow">⌃</span>
+</div>
+
+<!-- Item Card -->
+<div *ngIf="expanded">
+  <div class="item-card" *ngFor="let item of filteredItems">
+
+    <div class="item-info">
+      <span class="veg-indicator" [class.veg]="item.isVeg"></span>
+      <h3>{{ item.name }}</h3>
+
+      <div class="rating">
+        ⭐ {{ item.rating }}
+      </div>
+
+      <div class="price">
+        Rs : {{ item.price}}
+      </div>
+    </div>
+
+    <div class="item-image">
+      <img [src]="item.image" alt="" />
+      <button class="add-btn">Add</button>
+    </div>
+
+  </div>
+</div>

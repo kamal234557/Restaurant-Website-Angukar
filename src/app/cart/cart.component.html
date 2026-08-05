@@ -1,0 +1,11 @@
+<h2>My Cart</h2>
+<div *ngIf="cartItems.length === 0">
+    card is empty
+</div>
+<div *ngFor="let item of cartItems">
+    <p>
+        {{item.name}} |
+        Qty. {{item.quantity}} |
+        Rs. {{item.price * item.quantity}} 
+    </p>
+</div>

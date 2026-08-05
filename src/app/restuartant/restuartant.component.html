@@ -1,0 +1,14 @@
+<div *ngIf="loading" class="loading-screen">
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Loading_icon.gif"
+    alt="Loading..."
+    class="loader-img"
+  />
+</div>
+<div *ngFor="let i of menuItems" >the id's are :{{i}}</div>
+<app-navbar [foodCourts]="foodCourts" (locationChanged)="onLocationChange($event)" ></app-navbar>
+<app-cuisine [cuisinelist]="cuisineList"></app-cuisine>
+<app-spotlight [items]="spotlightItems"></app-spotlight>
+<app-restaurant-card [restaurant]="restaurants"
+[foodCourtId]="selectedFoodCourtId"></app-restaurant-card>
+<app-footer></app-footer>

@@ -1,0 +1,26 @@
+<h2 class="cuisine-title">What's on your mind</h2>
+
+<div class="cuisine-wrapper">
+  <div *ngIf="cuisinelist.length === 0"
+       style="padding: 30px; font-size: 18px; text-align: center;">
+    No cuisines available
+  </div>
+
+  <div class="cuisine-row"  
+       *ngIf="cuisinelist.length > 0">
+
+    <div class="cuisine-card" 
+         *ngFor="let cuisine of cuisinelist" (click)="onClickCard(cuisine)">
+
+      <img [src]="cuisine.imageUrl"
+           [alt]="cuisine.cuisineName"
+           loading="lazy"> 
+
+      <h4>{{ cuisine.cuisineName}}</h4>
+
+    </div>
+  </div>
+
+</div>
+
+    

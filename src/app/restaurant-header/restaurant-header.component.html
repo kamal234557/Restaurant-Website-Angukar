@@ -1,0 +1,21 @@
+<div class="header">
+  <div class="top-row">
+    <button class="back-btn" (click)="back.emit()">←</button>
+
+    <div class="title">
+      <h1>{{ name }}</h1>
+      <div class="rating">
+        ⭐ {{ rating }} Rating
+      </div>
+    </div>
+  </div>
+
+  <div class="search-container">
+    <input
+      type="text"
+      placeholder="Search Menu Item or Cuisine"
+      [(ngModel)]="searchText"
+      (input)="onSearch()"
+    />
+  </div>
+</div>

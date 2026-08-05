@@ -1,0 +1,8 @@
+<app-restaurant-header 
+  [name]="restaurant?.brandName"
+  [rating]="restaurant?.rating"
+  (search)="onSearch($event)"
+  (back)="goBack()">
+</app-restaurant-header>
+
+<app-menu-selection></app-menu-selection>

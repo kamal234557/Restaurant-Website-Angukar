@@ -1,0 +1,56 @@
+.header {
+  background: linear-gradient(180deg, #0a1625, #0f243f);
+  padding: 16px 20px 24px;
+  color: #fff;
+}
+
+.top-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.title h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.rating {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #f5c542;
+}
+
+
+.search-container {
+  margin-top: 16px;
+  position: relative;
+  max-width: 520px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 12px 44px 12px 16px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #555;
+}

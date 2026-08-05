@@ -1,0 +1,53 @@
+<div>{{items.length}}</div>
+<h2 class="spotlight-title">In the spotlight</h2>
+
+<div class="spotlight-wrapper">
+
+
+  <button class="arrow left"
+          (click)="scrollLeft(cardRow)">
+    ←
+  </button>
+
+
+  <div class="spotlight-row" #cardRow>
+
+
+    <div class="spotlight-card"
+         *ngFor="let item of items">
+
+      <div class="image-box">
+        <img [src]="item.itemImageUrl"
+             [alt]="item.name"
+             loading="lazy">
+      </div>
+
+      <div class="card-body">
+        <h4>{{ item.name }}</h4>
+        <p class="brand">{{ item.brand }}</p>
+        <p class="price">Price: Rs.{{ item.price }}</p>
+      </div>
+
+
+      <button class="add-btn" *ngIf="item.quantity === 0">
+          Add
+        </button>
+
+        <div class="qty-box" *ngIf="item.quantity > 0">
+          <button>-</button>
+          <span>{{ item.quantity }}</span>
+          <button>+</button>
+        </div>
+
+    </div> 
+
+  </div>
+
+  <button class="arrow right"
+          (click)="scrollRight(cardRow)">
+    →
+  </button>
+
+</div>
+
+

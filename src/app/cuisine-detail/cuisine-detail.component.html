@@ -1,0 +1,44 @@
+<div class="header">
+  <div class="top-row">
+    <button class="back-btn" (click)="goBack()">←</button>
+    <div class="title"> 
+      <h1>{{ name }}</h1>
+      <div class="rating">
+        ⭐ {{rating}} Rating
+      </div>
+    </div>
+  </div>
+
+  <div class="search-container">
+    <input
+      type="text"
+      placeholder="Search Menu Item or Cuisine"
+      (input)="onSearch()"
+    />
+  </div>
+  </div>
+<div class="container"> 
+  
+  <div class="card" *ngFor="let item of items"> 
+
+    <div class="card-left">
+      <h2>{{item?.name}}</h2>
+      <p class="rating">⭐ 0</p>
+
+      <p class="price">Rs : {{item?.price}}</p>
+    </div>
+
+    <div class="card-right">
+      <img 
+        [src]="item?.itemImageUrl "
+        alt="food image"
+      >
+
+      <button class="add-btn" >Add</button>
+    </div>
+
+  </div>
+
+</div> 
+
+

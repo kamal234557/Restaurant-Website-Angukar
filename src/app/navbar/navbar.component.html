@@ -1,0 +1,25 @@
+<nav class="navbar">
+
+  <div class="nav-left">
+    <img src="https://www.isthara.com/assets/website/images/home/img/logo/istharalogo.svg" class="logo" />
+
+    <div class="location">
+      <select (change)="onChange($event)">
+        <option *ngFor="let fc of foodCourts" [value]="fc.foodCourtId">
+          {{ fc.foodCourtName}}
+        </option>
+      </select>
+      <span class="mall-text">Ats mall</span>
+    </div>
+  </div>
+
+  <div class="nav-right">
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+
+    <div class="search-icon">
+      <img src="https://www.isthara.com/assets/codining/images/common/header-search-icon.svg">
+    </div>
+  </div>
+
+</nav>

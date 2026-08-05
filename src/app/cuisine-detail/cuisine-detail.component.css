@@ -1,0 +1,185 @@
+
+.back-btn {
+  background: none;
+  border: none;
+  color:black;
+  font-size: 22px;
+  cursor: pointer;
+}
+body{
+  background:#f5f6fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.load-btn{
+  display:block;
+  margin:40px auto 20px auto;
+
+  padding:12px 26px;
+
+  background:#28a745;
+  color:white;
+
+  border:none;
+  border-radius:8px;
+
+  font-size:16px;
+  font-weight:600;
+
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.load-btn:hover{
+  background:#218838;
+}
+
+
+
+.container{
+  width:75%;
+  margin:auto;
+}
+
+
+
+.card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  background:white;
+  padding:20px;
+
+  margin-bottom:22px;
+
+  border-radius:14px;
+
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+
+  transition:0.25s ease;
+}
+
+
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+
+
+.card-left h2{
+  margin:0;
+  font-size:22px;
+}
+
+.rating{
+  margin:8px 0;
+  color:#ff7a00;
+  font-weight:600;
+}
+
+.price{
+  font-size:18px;
+  font-weight:bold;
+}
+
+
+.card-right{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+
+
+.card-right img{
+  width:130px;
+  height:105px;
+
+  object-fit:cover;
+
+  border-radius:10px;
+}
+
+
+.add-btn{
+  margin-top:10px;
+
+  padding:7px 22px;
+
+  background:#1e4d63;
+  color:white;
+
+  border:none;
+  border-radius:7px;
+
+  font-weight:600;
+
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.add-btn:hover{
+  background:#163847;
+} 
+.header {
+  background: linear-gradient(180deg, #0a1625, #0f243f);
+  padding: 16px 20px 24px;
+  color: #fff;
+}
+
+.top-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.title h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.rating {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #f5c542;
+}
+
+
+.search-container {
+  margin-top: 16px;
+  position: relative;
+  max-width: 520px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 12px 44px 12px 16px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #555;
+}
+
